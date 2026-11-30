@@ -1,0 +1,16 @@
+# .github/FUNDING.yml
+# Copia este archivo a .github/FUNDING.yml en tu repositorio.
+# Documentacion: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+
+github: [{{GITHUB_USER}}]
+# Si tienes multiples maintainers: github: [user1, user2]
+
+# Plataformas externas (descomenta las que uses)
+# patreon: {{PATREON_USER}}
+# open_collective: {{OC_SLUG}}
+# ko_fi: {{KOFI_USER}}
+# buy_me_a_coffee: {{BUYMEACOFFEE_USER}}
+# custom: ["{{KOFI_URL}}", "{{OC_URL}}"]
+
+# Nota: solo se muestran hasta 4 plataformas en el boton Sponsor.
+# Elige las mas relevantes para tu audiencia.

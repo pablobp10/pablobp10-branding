@@ -1,0 +1,64 @@
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
+
+Copyright (C) {{YEAR}} {{AUTHOR}}
+
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
+Preamble
+
+The GNU Affero General Public License is a free, copyleft license for
+software and other kinds of works, specifically designed to ensure
+cooperation with the community in the case of network server software.
+
+The GNU Affero General Public License is based on the GNU General Public
+License version 3, with one added requirement: if you run a modified
+program on a server and let other users communicate with it there, you must
+also provide the source code to those users.
+
+For the full text of the GNU GPL v3 (sections 0-12 and 14-17), see
+GPL-3.0.txt in this same folder. The only difference is section 13 below.
+
+ADDITIONAL TERM (Section 13 — Remote Network Interaction):
+
+13. Remote Network Interaction; Use with the GNU General Public License.
+
+Notwithstanding any other provision of this License, if you modify the
+Program, your modified version must prominently offer all users
+interacting with it remotely through a computer network (if your version
+supports such interaction) an opportunity to receive the Corresponding
+Source of your version by providing access to the Corresponding Source
+from a network server at no charge, through some standard or customary
+means of facilitating copying of software. This Corresponding Source
+shall include the Corresponding Source for any work covered by version 3
+of the GNU General Public License that is incorporated pursuant to the
+following paragraph.
+
+Notwithstanding any other provision of this License, you have permission
+to link or combine any covered work with a work licensed under version 3
+of the GNU General Public License into a single combined work, and to
+convey the resulting work. The terms of this License will continue to
+apply to the part which is the covered work, but the special requirements
+of the GNU Affero General Public License, section 13, concerning
+interaction through a network will apply to the combination as such.
+
+How to Apply These Terms to Your New Programs
+
+Attach the following notices to the program. It is safest to attach them
+to the start of each source file.
+
+    {{PROJECT_NAME}}  Copyright (C) {{YEAR}}  {{AUTHOR}}
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU Affero General Public License as
+    published by the Free Software Foundation, either version 3 of the
+    License, or (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU Affero General Public License for more details.
+
+    You should have received a copy of the GNU Affero General Public
+    License along with this program.  If not, see
+    <https://www.gnu.org/licenses/>.

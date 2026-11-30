@@ -1,0 +1,145 @@
+# .gitignore — Generic multi-language template
+# Copy and adapt to your project. Remove sections you don't use.
+
+# ===== Operating system =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*~
+
+# ===== Editors / IDEs =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+*.rej
+.project
+.classpath
+.settings/
+*.iml
+
+# ===== Logs and temporaries =====
+*.log
+logs/
+tmp/
+temp/
+*.pid
+*.seed
+*.pid.lock
+
+# ===== Dependencies =====
+node_modules/
+vendor/
+bower_components/
+jspm_packages/
+.pnp
+.pnp.js
+
+# ===== Builds / output =====
+dist/
+build/
+out/
+target/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== Rust =====
+target/
+# Cargo.lock  # uncomment if library
+
+# ===== Java / Kotlin / Gradle / Maven =====
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+build/
+out/
+.mvn/
+target/
+
+# ===== Go =====
+*.test
+*.prof
+go.work
+
+# ===== .NET / C# =====
+bin/
+obj/
+*.user
+*.suo
+
+# ===== Ruby =====
+*.gem
+.bundle/
+vendor/bundle/
+
+# ===== PHP / Composer =====
+vendor/
+# composer.lock  # uncomment if app
+
+# ===== Environment / secrets =====
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+secrets/
+credentials.json
+serviceAccountKey.json
+
+# ===== Databases =====
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+
+# ===== Docker =====
+.dockerignore
+
+# ===== Terraform =====
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# ===== Misc =====
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+.vercel/
+.netlify/
