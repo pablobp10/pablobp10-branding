@@ -1,0 +1,19 @@
+# .gitignore — Personal preset (pablobp10)
+# Same as generic template. Copy to your repo root.
+
+.DS_Store
+node_modules/
+__pycache__/
+*.py[cod]
+target/
+dist/
+build/
+.env
+.env.local
+*.log
+*.sqlite
+*.db
+*.pem
+*.key
+.vscode/
+.idea/

@@ -186,6 +186,17 @@ Branding/
     ├── README-material.md        # README template (Material Design style)
     ├── decorative-elements.md    # Decorative elements for README
     └── fun-elements.md           # Fun / playful decorative elements
+
+personal/                          # Pre-filled preset with your data (pablobp10)
+├── README.md
+├── variables.md
+├── .gitignore
+├── github-sponsors/
+├── kofi/
+├── open-collective/
+├── licenses/
+├── assets/
+└── templates/
 ```
 
 ## 🚀 How to use
