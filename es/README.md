@@ -121,6 +121,18 @@ Contenido oculto que se expande al hacer click.
 > [!IMPORTANT]
 > Informacion clave que los usuarios deben conocer.
 
+### Ejemplo divertido
+
+<div align="center">
+
+![Made with love](https://img.shields.io/badge/Made%20with-%E2%9D%A4-red?style=for-the-badge)
+![Powered by coffee](https://img.shields.io/badge/Powered%20by-Coffee-brown?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)
+![Vibes](https://img.shields.io/badge/Vibes-Immaculate-ff69b4?style=for-the-badge)
+
+(っ◔◡◔)っ ♥ open source ♥
+
+</div>
+
 ### Footer con redes sociales
 
 <div align="center">
@@ -151,7 +163,7 @@ Branding/
 ├── assets/
 │   ├── badges/
 │   └── graphics/
-└── templates/
+└── templates/ (incluye fun-elements.md)
 ```
 
 ## 🚀 Como usar

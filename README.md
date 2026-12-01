@@ -121,6 +121,18 @@ Hidden content that expands on click.
 > [!IMPORTANT]
 > Key information users need to know.
 
+### Fun example
+
+<div align="center">
+
+![Made with love](https://img.shields.io/badge/Made%20with-%E2%9D%A4-red?style=for-the-badge)
+![Powered by coffee](https://img.shields.io/badge/Powered%20by-Coffee-brown?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)
+![Vibes](https://img.shields.io/badge/Vibes-Immaculate-ff69b4?style=for-the-badge)
+
+(っ◔◡◔)っ ♥ open source ♥
+
+</div>
+
 ### Footer with social buttons
 
 <div align="center">
@@ -171,7 +183,8 @@ Branding/
 └── templates/
     ├── support-section.md        # "Support" section for README
     ├── README-material.md        # README template (Material Design style)
-    └── decorative-elements.md    # Decorative elements for README
+    ├── decorative-elements.md    # Decorative elements for README
+    └── fun-elements.md           # Fun / playful decorative elements
 ```
 
 ## 🚀 How to use
