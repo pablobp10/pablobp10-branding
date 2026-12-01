@@ -334,6 +334,139 @@ Open Collective supports PayPal in two ways:
 
 ---
 
+## Open Collective — Detailed configuration to receive payments
+
+### As a payee (receiving expenses via PayPal)
+
+1. **Create Open Collective account**
+   - Go to https://opencollective.com → sign up with email or GitHub.
+
+2. **Connect PayPal via OAuth**
+   - Go to your profile → **Settings** → **Payout Methods**.
+   - Click **Add Payout Method** → select **PayPal**.
+   - Click **Connect with PayPal** → authorize Open Collective.
+   - Your PayPal account must be **verified** (confirmed identity, email, bank account linked to PayPal).
+   - After connection, a **Verified** badge appears on your payout method.
+
+3. **Complete identity verification**
+   - Open Collective receives your name, email, and country from PayPal.
+   - Country may show "unknown" temporarily (PayPal scope pending) — will be resolved later.
+
+4. **Submit expenses**
+   - Go to your Collective → **Expenses** → **New Expense**.
+   - Select **PayPal** as payout method.
+   - Enter amount and description.
+   - Submit for approval.
+
+5. **Fiscal host approves and pays**
+   - Fiscal host reviews and approves the expense.
+   - Payment is processed via **PayPal Payouts** (batched, hourly).
+   - Batch ID appears in expense timeline for reconciliation.
+   - Recipient has **30 days** to accept payment if no PayPal account exists.
+
+6. **Track payments**
+   - Check expense status: Processing → Paid (or Error if failed).
+   - View PayPal Payouts dashboard for batch details.
+   - Reconcile using batch ID.
+
+### As a Collective (raising funds via Open Source Collective)
+
+1. **Create Collective** (see section 3 above).
+2. **Apply to Open Source Collective** (fiscal host).
+3. **Enable PayPal for contributions** (contact OSC to enable PayPal as payment method).
+4. **Configure tiers** (Backers and Sponsors).
+5. **Add README snippet** and promote.
+
+### PayPal payout requirements
+- PayPal **Business account** with **Payouts access** (request via PayPal Developer portal).
+- Fiscal host must have sufficient PayPal balance to pay expenses.
+- Payee must have verified PayPal account (identity, email, bank/card linked).
+- Legacy (unverified) payout methods still work but may require reconnection.
+
+### Open Collective platform subscription (March 2026+)
+- **Discover**: $0/month — up to 1 active Collective, 10 paid expenses/month. No payout processor integrations.
+- **Basic**: $60/month — includes PayPal/Wise payout integrations.
+- **Pro**: $320/month — legal docs, bank sync, managed funds.
+- If you need PayPal payouts, you need **Basic** tier ($60/month) OR use manual payouts via fiscal host.
+
+---
+
+## Configuration for Spain (España)
+
+### GitHub Sponsors — Stripe Connect (bank account)
+
+Since you are in Spain and want to use a **bank account** (cuenta bancaria) instead of PayPal:
+
+1. **Sign up for GitHub Sponsors** → choose **Stripe Connect** (not fiscal host).
+2. **Stripe Connect onboarding** (Spain):
+   - Stripe supports Spain. You'll need:
+     - **IBAN** (Spanish bank account number, starting with ES).
+     - **Tax ID (NIF/NIE)** — your Spanish tax identification number.
+     - **Personal identification** (DNI/NIE/passport).
+     - **Address** in Spain.
+   - Stripe Connect Express onboarding takes ~2 minutes.
+   - Ensure all info is correct before submitting (difficult to update later).
+
+3. **Tax information (W-8/W-9)**
+   - As a Spanish resident (non-US), you'll submit **Form W-8BEN** (Certificate of Foreign Status of Beneficial Owner).
+   - GitHub/Stripe will prompt you during setup.
+   - You may need your **NIF** and possibly a **US TIN** (not always required for W-8BEN).
+   - Consult a Spanish tax advisor (asesor fiscal) for proper declaration of foreign income.
+
+4. **Payouts**
+   - First payout: 60 days after first sponsorship.
+   - Then: 22nd of each month (Stripe Connect) regardless of balance (cross-border may have minimum).
+   - Payouts go to your Spanish bank account via SEPA transfer (free, 1-2 business days).
+   - Currency: USD converted to EUR at Stripe's exchange rate (small fee may apply).
+
+5. **VAT / IVA considerations**
+   - GitHub Sponsors payments are B2B services. As a Spanish resident, you may need to:
+     - Register as **autónomo** (self-employed) or have a company.
+     - Issue invoices for services (GitHub acts as platform, not your client).
+     - Declare income in your **IRPF** (personal income tax) or **IS** (corporate tax).
+     - VAT (IVA): GitHub Sponsors is a US service; reverse charge may apply. Consult your tax advisor.
+   - Keep records of all payouts for tax declaration.
+
+6. **Stripe Connect settings**
+   - Log in to Stripe Dashboard → Settings → Payouts.
+   - Set payout schedule (daily/weekly/monthly) — default is automatic.
+   - Verify bank account (micro-deposits or instant verification).
+   - Enable SEPA payouts (automatic for EU bank accounts).
+
+### Ko-fi — PayPal (Spain)
+
+1. **Create Ko-fi account** → connect **PayPal**.
+2. **PayPal Spain account**:
+   - Personal or Business PayPal account (both work).
+   - Link a Spanish bank account or card to PayPal for withdrawals.
+   - PayPal fees for Spain: ~3.49% + €0.35 for domestic; international +1.5%.
+3. **Withdrawals**: Transfer from PayPal to your Spanish bank account (free, 1-3 business days; instant for fee).
+4. **Tax**: Same as above — declare income, issue invoices if autónomo.
+
+### Open Collective — PayPal (Spain)
+
+1. **Create Open Collective account** → apply to Open Source Collective.
+2. **Connect PayPal** via OAuth (verified PayPal account required).
+3. **PayPal Spain**: same requirements as above.
+4. **Payouts**: via PayPal Payouts (batched, hourly) to your PayPal account.
+5. **Tax**: Same considerations as above.
+
+### Spanish tax checklist (autónomo / freelance)
+
+- [ ] Register as **autónomo** (RETA) if not already.
+- [ ] Obtain **NIF** (or NIE for foreigners).
+- [ ] Register with **Hacienda** (AEAT) for economic activity.
+- [ ] Issue **invoices** (facturas) for all income (even from platforms).
+- [ ] Declare income in **quarterly IRPF** (Modelo 130) and **annual IRPF** (Modelo 100).
+- [ ] VAT (IVA): if applicable, file **Modelo 303** (quarterly) and **Modelo 390** (annual).
+- [ ] Keep all payout receipts and platform statements.
+- [ ] Consult a **gestor/asesor fiscal** for proper setup.
+
+### Recommended: gestor fiscal
+For a small open source project with donations, a gestor (tax advisor) typically charges €30-60/month and handles all filings. This is highly recommended to avoid errors.
+
+---
+
 ## Recommended setup order
 
 1. **Ko-fi** (easiest, lowest fees, direct PayPal) — set up first.

@@ -333,6 +333,139 @@ Open Collective soporta PayPal de dos formas:
 
 ---
 
+## Open Collective — Configuracion detallada para recibir pagos
+
+### Como payee (recibiendo gastos via PayPal)
+
+1. **Crear cuenta de Open Collective**
+   - Ve a https://opencollective.com → registrate con email o GitHub.
+
+2. **Conectar PayPal via OAuth**
+   - Ve a tu perfil → **Settings** → **Payout Methods**.
+   - Click **Add Payout Method** → selecciona **PayPal**.
+   - Click **Connect with PayPal** → autoriza Open Collective.
+   - Tu cuenta de PayPal debe estar **verificada** (identidad confirmada, email, cuenta bancaria vinculada a PayPal).
+   - Despues de la conexion, aparece un badge **Verified** en tu metodo de pago.
+
+3. **Completar verificacion de identidad**
+   - Open Collective recibe tu nombre, email y pais de PayPal.
+   - El pais puede mostrar "unknown" temporalmente (scope de PayPal pendiente) — se resolvera despues.
+
+4. **Enviar gastos**
+   - Ve a tu Collective → **Expenses** → **New Expense**.
+   - Selecciona **PayPal** como metodo de pago.
+   - Ingresa monto y descripcion.
+   - Envia para aprobacion.
+
+5. **El fiscal host aprueba y paga**
+   - El fiscal host revisa y aprueba el gasto.
+   - El pago se procesa via **PayPal Payouts** (por lotes, cada hora).
+   - El Batch ID aparece en el timeline del gasto para reconciliacion.
+   - El receptor tiene **30 dias** para aceptar el pago si no tiene cuenta PayPal.
+
+6. **Rastrear pagos**
+   - Verifica estado del gasto: Processing → Paid (o Error si fallo).
+   - Revisa el dashboard de PayPal Payouts para detalles del lote.
+   - Reconcilia usando el Batch ID.
+
+### Como Collective (recaudando fondos via Open Source Collective)
+
+1. **Crear Collective** (ver seccion 3 arriba).
+2. **Aplicar a Open Source Collective** (fiscal host).
+3. **Habilitar PayPal para contribuciones** (contacta a OSC para habilitar PayPal como metodo de pago).
+4. **Configurar tiers** (Backers y Sponsors).
+5. **Añadir snippet al README** y promocionar.
+
+### Requisitos de pago via PayPal
+- Cuenta PayPal **Business** con acceso a **Payouts** (solicitar via portal de desarrolladores de PayPal).
+- El fiscal host debe tener balance suficiente en PayPal para pagar gastos.
+- El payee debe tener cuenta PayPal verificada (identidad, email, banco/tarjeta vinculada).
+- Metodos de pago legacy (unverified) aun funcionan pero pueden requerir reconexion.
+
+### Suscripcion de plataforma Open Collective (marzo 2026+)
+- **Discover**: $0/mes — hasta 1 Collective activo, 10 gastos pagados/mes. Sin integraciones de procesador de pago.
+- **Basic**: $60/mes — incluye integraciones de pago via PayPal/Wise.
+- **Pro**: $320/mes — docs legales, sincronizacion bancaria, fondos gestionados.
+- Si necesitas pagos via PayPal, necesitas tier **Basic** ($60/mes) O usa pagos manuales via fiscal host.
+
+---
+
+## Configuracion para España
+
+### GitHub Sponsors — Stripe Connect (cuenta bancaria)
+
+Como estas en España y quieres usar una **cuenta bancaria** (en lugar de PayPal):
+
+1. **Registrate en GitHub Sponsors** → elige **Stripe Connect** (no fiscal host).
+2. **Onboarding de Stripe Connect (España)**:
+   - Stripe soporta España. Necesitaras:
+     - **IBAN** (numero de cuenta bancaria española, empezando por ES).
+     - **NIF/NIE** — tu numero de identificacion fiscal español.
+     - **Identificacion personal** (DNI/NIE/pasaporte).
+     - **Direccion** en España.
+   - El onboarding de Stripe Connect Express toma ~2 minutos.
+   - Asegurate de que toda la info sea correcta antes de enviar (dificil de actualizar despues).
+
+3. **Informacion fiscal (W-8/W-9)**
+   - Como residente español (no-US), enviaras **Formulario W-8BEN** (Certificado de Status Extranjero del Beneficiario).
+   - GitHub/Stripe te pediran durante la configuracion.
+   - Puedes necesitar tu **NIF** y posiblemente un **TIN de US** (no siempre requerido para W-8BEN).
+   - Consulta con un asesor fiscal español para la declaracion correcta de ingresos extranjeros.
+
+4. **Pagos**
+   - Primer pago: 60 dias despues del primer patrocinio.
+   - Luego: dia 22 de cada mes (Stripe Connect) sin importar balance (cross-border puede tener minimo).
+   - Los pagos van a tu cuenta bancaria española via transferencia SEPA (gratis, 1-2 dias habiles).
+   - Moneda: USD convertido a EUR a la tasa de cambio de Stripe (puede aplicar pequeña comision).
+
+5. **Consideraciones de IVA**
+   - Los pagos de GitHub Sponsors son servicios B2B. Como residente español, puede que necesites:
+     - Registrarte como **autonomo** o tener una empresa.
+     - Emitir facturas por los servicios (GitHub actua como plataforma, no como tu cliente).
+     - Declarar ingresos en tu **IRPF** (persona fisica) o **IS** (sociedades).
+     - IVA: GitHub Sponsors es un servicio de US; puede aplicar inversion del sujeto pasivo. Consulta con tu asesor fiscal.
+   - Guarda registros de todos los pagos para la declaracion de impuestos.
+
+6. **Configuracion de Stripe Connect**
+   - Inicia sesion en Stripe Dashboard → Settings → Payouts.
+   - Establece calendario de pagos (diario/semanal/mensual) — default es automatico.
+   - Verifica cuenta bancaria (micro-depositos o verificacion instantanea).
+   - Habilita pagos SEPA (automatico para cuentas bancarias de la UE).
+
+### Ko-fi — PayPal (España)
+
+1. **Crear cuenta de Ko-fi** → conecta **PayPal**.
+2. **Cuenta de PayPal España**:
+   - Cuenta PayPal personal o Business (ambas funcionan).
+   - Vincula una cuenta bancaria española o tarjeta a PayPal para retirar fondos.
+   - Fees de PayPal para España: ~3.49% + €0.35 para domesticos; internacionales +1.5%.
+3. **Retiros**: Transfiere de PayPal a tu cuenta bancaria española (gratis, 1-3 dias habiles; instantaneo con comision).
+4. **Impuestos**: Igual que arriba — declara ingresos, emite facturas si eres autonomo.
+
+### Open Collective — PayPal (España)
+
+1. **Crear cuenta de Open Collective** → aplica a Open Source Collective.
+2. **Conectar PayPal** via OAuth (cuenta PayPal verificada requerida).
+3. **PayPal España**: mismos requisitos que arriba.
+4. **Pagos**: via PayPal Payouts (por lotes, cada hora) a tu cuenta PayPal.
+5. **Impuestos**: mismas consideraciones que arriba.
+
+### Checklist fiscal español (autonomo / freelance)
+
+- [ ] Registrarte como **autonomo** (RETA) si no lo estas ya.
+- [ ] Obtener **NIF** (o NIE para extranjeros).
+- [ ] Registrarte en **Hacienda** (AEAT) para actividad economica.
+- [ ] Emitir **facturas** por todos los ingresos (incluso de plataformas).
+- [ ] Declarar ingresos en **IRPF trimestral** (Modelo 130) y **IRPF anual** (Modelo 100).
+- [ ] IVA: si aplica, presentar **Modelo 303** (trimestral) y **Modelo 390** (anual).
+- [ ] Guardar todos los recibos de pago y estados de plataforma.
+- [ ] Consultar con un **gestor/asesor fiscal** para configuracion adecuada.
+
+### Recomendacion: gestor fiscal
+Para un proyecto open source pequeño con donaciones, un gestor (asesor fiscal) cobra tipicamente €30-60/mes y gestiona todos los tramites. Altamente recomendado para evitar errores.
+
+---
+
 ## Orden recomendado de configuracion
 
 1. **Ko-fi** (mas facil, tasas mas bajas, PayPal directo) — configura primero.
