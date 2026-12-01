@@ -2,19 +2,21 @@
 
 Collection of widgets and charts to beautify your README and show project metrics.
 
-## GitHub Readme Stats
+## GitHub Profile Summary Cards (alternative to github-readme-stats, which may be down)
 
 ```markdown
-![Stats](https://github-readme-stats.vercel.app/api?username={{GITHUB_USER}}&show_icons=true&theme=transparent&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username={{GITHUB_USER}}&layout=compact&theme=transparent&hide_border=true)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username={{GITHUB_USER}}&theme=github_dark)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username={{GITHUB_USER}}&theme=github_dark)
+![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username={{GITHUB_USER}}&theme=github_dark)
+![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username={{GITHUB_USER}}&theme=github_dark)
 ```
 
-Available themes: `transparent`, `dark`, `radical`, `merko`, `gruvbox`, `tokyonight`, `onedark`, `cobalt`, `synthwave`, `highcontrast`, `dracula`.
+Available themes: `github`, `github_dark`, `solarized_dark`, `solarized_light`, `dracula`, `monokai`, `vue`, `vue_dark`, `nord_dark`, `one_dark`.
 
 ## GitHub Streak Stats
 
 ```markdown
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user={{GITHUB_USER}}&theme=transparent&hide_border=true)
+![Streak](https://streak-stats.demolab.com/?user={{GITHUB_USER}}&hide_border=true)
 ```
 
 ## Activity Graph
@@ -64,7 +66,7 @@ Available themes: `transparent`, `dark`, `radical`, `merko`, `gruvbox`, `tokyoni
 ## Skillicons (technology icons)
 
 ```markdown
-![Skills](https://skillicons.dev/icons?i=python,rust,nodejs,docker,git,github,vscode&theme=auto)
+![Skills](https://skillicons.dev/icons?i=python,rust,nodejs,docker,git,github,vscode)
 ```
 
 ## Social proof (contributors)

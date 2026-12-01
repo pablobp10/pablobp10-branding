@@ -55,14 +55,21 @@ A continuacion una vista previa en vivo de los badges, graficas y elementos deco
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=pablobp10&show_icons=true&theme=transparent&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pablobp10&layout=compact&theme=transparent&hide_border=true)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pablobp10&theme=github_dark)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pablobp10&theme=github_dark)
 
 </div>
 
 <div align="center">
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=pablobp10&theme=transparent&hide_border=true)
+![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pablobp10&theme=github_dark)
+![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pablobp10&theme=github_dark)
+
+</div>
+
+<div align="center">
+
+![Streak](https://streak-stats.demolab.com/?user=pablobp10&hide_border=true)
 
 </div>
 
@@ -81,7 +88,7 @@ A continuacion una vista previa en vivo de los badges, graficas y elementos deco
 ### Skillicons
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,nodejs,docker,git,github,vscode&theme=auto" />
+  <img src="https://skillicons.dev/icons?i=python,rust,nodejs,docker,git,github,vscode" />
 </div>
 
 ### Divisor decorativo
