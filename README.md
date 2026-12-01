@@ -4,7 +4,133 @@ Generic and reusable templates to configure **donations, sponsorship, licenses, 
 
 > 🌍 **Languages:** [English](README.md) · [Español](es/README.md)
 
-## Structure
+<div align="center">
+
+![Status](https://img.shields.io/badge/status-active-success?style=for-the-badge)
+![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.0.0-informational?style=for-the-badge)
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/pablobp10)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/pablobp10)
+[![Open Collective](https://img.shields.io/badge/Open%20Collective-Support-7fadf2?style=for-the-badge&logo=opencollective&logoColor=white)](https://opencollective.com/pablobp10-branding)
+
+</div>
+
+---
+
+## 📋 Table of contents
+
+- [About the project](#about-the-project)
+- [Preview / Demo](#preview--demo)
+- [Structure](#structure)
+- [How to use](#how-to-use)
+- [Common placeholders](#common-placeholders)
+- [Notes](#notes)
+
+---
+
+## 🎯 About the project
+
+This pack provides ready-to-use templates for funding, licensing, gitignore, README styling (Material Design, dark/light aware), badges, tracking charts and decorative elements. Everything is generic and reusable across all your projects.
+
+---
+
+## 👀 Preview / Demo
+
+Below is a live preview of the badges, charts and decorative elements included in this pack (using this repo as example).
+
+### Badges
+
+<div align="center">
+
+![Stars](https://img.shields.io/github/stars/pablobp10/pablobp10-branding?style=social)
+![Forks](https://img.shields.io/github/forks/pablobp10/pablobp10-branding?style=social)
+![Issues](https://img.shields.io/github/issues/pablobp10/pablobp10-branding?style=social)
+![Last Commit](https://img.shields.io/github/last-commit/pablobp10/pablobp10-branding?style=for-the-badge)
+![License](https://img.shields.io/github/license/pablobp10/pablobp10-branding?style=for-the-badge)
+
+</div>
+
+### Tracking charts
+
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=pablobp10&show_icons=true&theme=transparent&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pablobp10&layout=compact&theme=transparent&hide_border=true)
+
+</div>
+
+<div align="center">
+
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=pablobp10&theme=transparent&hide_border=true)
+
+</div>
+
+### Capsule Render banner
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=header&text=pablobp10-branding&fontSize=30&fontColor=ffffff&animation=fadeIn" width="100%"/>
+</div>
+
+### Typing SVG
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=667EEA&width=435&lines=Branding+%26+Funding+Pack;Open+Source;Made+with+love" alt="Typing SVG" />
+</div>
+
+### Skillicons
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,rust,nodejs,docker,git,github,vscode&theme=auto" />
+</div>
+
+### Decorative divider
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6b914685.gif" width="100%">
+</div>
+
+### Collapsible section example
+
+<details>
+<summary>📋 Click to see more details</summary>
+
+Hidden content that expands on click.
+
+- Item 1
+- Item 2
+- Item 3
+
+</details>
+
+### Callouts (GitHub)
+
+> [!NOTE]
+> Useful information users should know.
+
+> [!TIP]
+> Helpful advice for doing things better or easier.
+
+> [!IMPORTANT]
+> Key information users need to know.
+
+### Footer with social buttons
+
+<div align="center">
+
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/pablobp10)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pablobp10)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pablobp10@users.noreply.github.com)
+
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=100&section=footer" width="100%"/>
+</div>
+
+---
+
+## 📁 Structure
 
 ```
 Branding/
@@ -41,7 +167,7 @@ Branding/
     └── decorative-elements.md    # Decorative elements for README
 ```
 
-## How to use
+## 🚀 How to use
 
 1. Read `variables.md` and define your values (GitHub user, project name, links, etc.).
 2. Copy the content of each `README-snippet.md` to your project and replace placeholders.
@@ -54,7 +180,7 @@ Branding/
 9. Follow each `setup-checklist.md` to activate funding platforms.
 10. Use `templates/support-section.md` as the standard "Support" section.
 
-## Common placeholders
+## 🔤 Common placeholders
 
 See `variables.md` for the full list. Most used:
 
@@ -67,10 +193,11 @@ See `variables.md` for the full list. Most used:
 - `{{WEBSITE}}` — website (optional)
 - `{{YEAR}}` / `{{AUTHOR}}` — for licenses
 
-## Notes
+## 📝 Notes
 
 - All platforms are **complementary**; they don't compete. Each person/company chooses where to contribute.
 - None require offering additional services.
 - Suggested tiers are indicative; adjust to your project and audience.
 - Review fiscal policies of each platform according to your country.
 - Licenses include a guide with use cases and legal issues in `licenses/README-licenses.md`.
+- Always test your README in both light and dark mode before publishing.

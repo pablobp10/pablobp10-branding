@@ -2,73 +2,170 @@
 
 Plantilla generica y reutilizable para configurar **donaciones, patrocinio, licencias, .gitignore, estilo de README y elementos decorativos** en tus proyectos open source. Diseñada para copiar/adaptar en cualquier repo presente o futuro.
 
-## Estructura
+> 🌍 **Idiomas:** [English](../README.md) · [Español](README.md)
+
+<div align="center">
+
+![Status](https://img.shields.io/badge/status-active-success?style=for-the-badge)
+![License](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.0.0-informational?style=for-the-badge)
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/pablobp10)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/pablobp10)
+[![Open Collective](https://img.shields.io/badge/Open%20Collective-Support-7fadf2?style=for-the-badge&logo=opencollective&logoColor=white)](https://opencollective.com/pablobp10-branding)
+
+</div>
+
+---
+
+## 📋 Tabla de contenidos
+
+- [Sobre el proyecto](#sobre-el-proyecto)
+- [Vista previa / Demo](#vista-previa--demo)
+- [Estructura](#estructura)
+- [Como usar](#como-usar)
+- [Placeholders comunes](#placeholders-comunes)
+- [Notas](#notas)
+
+---
+
+## 🎯 Sobre el proyecto
+
+Este pack proporciona plantillas listas para usar de funding, licencias, gitignore, estilo de README (Material Design, compatible dark/light), badges, graficas de seguimiento y elementos decorativos. Todo es generico y reutilizable en todos tus proyectos.
+
+---
+
+## 👀 Vista previa / Demo
+
+A continuacion una vista previa en vivo de los badges, graficas y elementos decorativos incluidos en este pack (usando este repo como ejemplo).
+
+### Badges
+
+<div align="center">
+
+![Stars](https://img.shields.io/github/stars/pablobp10/pablobp10-branding?style=social)
+![Forks](https://img.shields.io/github/forks/pablobp10/pablobp10-branding?style=social)
+![Issues](https://img.shields.io/github/issues/pablobp10/pablobp10-branding?style=social)
+![Last Commit](https://img.shields.io/github/last-commit/pablobp10/pablobp10-branding?style=for-the-badge)
+![License](https://img.shields.io/github/license/pablobp10/pablobp10-branding?style=for-the-badge)
+
+</div>
+
+### Graficas de seguimiento
+
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=pablobp10&show_icons=true&theme=transparent&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pablobp10&layout=compact&theme=transparent&hide_border=true)
+
+</div>
+
+<div align="center">
+
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=pablobp10&theme=transparent&hide_border=true)
+
+</div>
+
+### Banner Capsule Render
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=header&text=pablobp10-branding&fontSize=30&fontColor=ffffff&animation=fadeIn" width="100%"/>
+</div>
+
+### Typing SVG
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=667EEA&width=435&lines=Branding+%26+Funding+Pack;Open+Source;Made+with+love" alt="Typing SVG" />
+</div>
+
+### Skillicons
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,rust,nodejs,docker,git,github,vscode&theme=auto" />
+</div>
+
+### Divisor decorativo
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6b914685.gif" width="100%">
+</div>
+
+### Seccion colapsable (ejemplo)
+
+<details>
+<summary>📋 Click para ver mas detalles</summary>
+
+Contenido oculto que se expande al hacer click.
+
+- Item 1
+- Item 2
+- Item 3
+
+</details>
+
+### Callouts (GitHub)
+
+> [!NOTE]
+> Informacion util que los usuarios deben conocer.
+
+> [!TIP]
+> Consejo util para hacer las cosas mejor o mas facil.
+
+> [!IMPORTANT]
+> Informacion clave que los usuarios deben conocer.
+
+### Footer con redes sociales
+
+<div align="center">
+
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/pablobp10)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pablobp10)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pablobp10@users.noreply.github.com)
+
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=100&section=footer" width="100%"/>
+</div>
+
+---
+
+## 📁 Estructura
 
 ```
 Branding/
-├── README.md                     # Este archivo
-├── .gitignore                    # Plantilla .gitignore multi-lenguaje
-├── variables.md                  # Placeholders a reemplazar
+├── README.md
+├── .gitignore
+├── variables.md
 ├── github-sponsors/
-│   ├── FUNDING.yml               # Archivo para .github/FUNDING.yml
-│   ├── tiers.md                  # Tiers sugeridos
-│   ├── README-snippet.md         # Snippet para README del proyecto
-│   └── setup-checklist.md        # Pasos de configuracion
 ├── kofi/
-│   ├── tiers.md
-│   ├── README-snippet.md
-│   └── setup-checklist.md
 ├── open-collective/
-│   ├── tiers.md
-│   ├── README-snippet.md
-│   └── setup-checklist.md
 ├── licenses/
-│   ├── README-licenses.md        # Guia de licencias y casos legales
-│   ├── MIT.txt
-│   ├── Apache-2.0.txt
-│   ├── GPL-3.0.txt
-│   ├── AGPL-3.0.txt
-│   ├── BSD-3-Clause.txt
-│   └── Unlicense.txt
 ├── assets/
-│   ├── badges/README.md          # Coleccion de badges (shields.io)
-│   └── graphics/README.md        # Graficas de seguimiento y decoracion
+│   ├── badges/
+│   └── graphics/
 └── templates/
-    ├── support-section.md        # Seccion "Support" para README
-    ├── README-material.md        # Plantilla README estilo Material Design
-    └── decorative-elements.md    # Elementos decorativos para README
 ```
 
-## Como usar
+## 🚀 Como usar
 
-1. Lee `variables.md` y define tus valores (usuario GitHub, nombre del proyecto, links, etc.).
-2. Copia el contenido de cada `README-snippet.md` a tu proyecto y reemplaza los placeholders.
-3. Copia `github-sponsors/FUNDING.yml` a `.github/FUNDING.yml` en tu repo.
-4. Copia `.gitignore` a la raiz de tu repo y ajusta las secciones.
+1. Lee `variables.md` y define tus valores.
+2. Copia el contenido de cada `README-snippet.md` a tu proyecto y reemplaza placeholders.
+3. Copia `github-sponsors/FUNDING.yml` a `.github/FUNDING.yml`.
+4. Copia `.gitignore` a la raiz de tu repo.
 5. Elige una licencia de `licenses/` y copiala como `LICENSE`.
 6. Usa `templates/README-material.md` como base para tu README.
 7. Añade badges de `assets/badges/README.md` y graficas de `assets/graphics/README.md`.
 8. Usa `templates/decorative-elements.md` para embellecer el README.
-9. Sigue cada `setup-checklist.md` para activar las plataformas de funding.
+9. Sigue cada `setup-checklist.md` para activar las plataformas.
 10. Usa `templates/support-section.md` como seccion estandar de "Support".
 
-## Placeholders comunes
+## 🔤 Placeholders comunes
 
-Ver `variables.md` para la lista completa. Los mas usados:
+Ver `variables.md` para la lista completa.
 
-- `{{GITHUB_USER}}` — tu usuario de GitHub
-- `{{PROJECT_NAME}}` — nombre del proyecto
-- `{{KOFI_USER}}` / `{{KOFI_URL}}` — Ko-fi
-- `{{OC_SLUG}}` / `{{OC_URL}}` — Open Collective
-- `{{PATREON_USER}}` — Patreon (opcional)
-- `{{EMAIL}}` — email de contacto
-- `{{WEBSITE}}` — sitio web (opcional)
-- `{{YEAR}}` / `{{AUTHOR}}` — para licencias
+## 📝 Notas
 
-## Notas
-
-- Todas las plataformas son **complementarias**; no compiten. Cada persona/empresa elige donde aportar.
+- Todas las plataformas son **complementarias**.
 - Ninguna requiere ofrecer servicios adicionales.
-- Los tiers sugeridos son orientativos; ajusta segun tu proyecto y audiencia.
-- Revisa las politicas fiscales de cada plataforma segun tu pais.
-- Las licencias incluyen guia de casos de uso y problemas legales en `licenses/README-licenses.md`.
+- Prueba tu README en modo claro y oscuro antes de publicar.
