@@ -154,6 +154,7 @@ Hidden content that expands on click.
 ```
 Branding/
 ├── README.md                     # This file
+├── ACCOUNTS-SETUP.md             # Detailed account setup guide (EN)
 ├── .gitignore                    # Multi-language .gitignore template
 ├── variables.md                  # Placeholders to replace
 ├── github-sponsors/

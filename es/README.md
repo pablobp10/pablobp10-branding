@@ -154,6 +154,7 @@ Contenido oculto que se expande al hacer click.
 ```
 Branding/
 ├── README.md
+├── ACCOUNTS-SETUP.md             # Guia detallada de configuracion de cuentas (ES)
 ├── .gitignore
 ├── variables.md
 ├── github-sponsors/
